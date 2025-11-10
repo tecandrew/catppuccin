@@ -6,8 +6,8 @@ def decorator(param):
 @decorator(param=1)
 def f(x):
     """
-    Syntax Highlighting Demo
-    @param x Parameter
+    Syntax: wizzaaaaaa????
+    @param ayylmaoooooo
     """
 
     def nested_func(y):
